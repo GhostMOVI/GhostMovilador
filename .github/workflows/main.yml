@@ -1,0 +1,42 @@
+
+name: GHOST MOVILADOR - Windows Build
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Instalar .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Instalar Inno Setup
+        shell: pwsh
+        run: choco install innosetup --yes --no-progress
+
+      - name: Compilar GHOST MOVILADOR
+        shell: pwsh
+        run: ./build-release.ps1
+
+      - name: Guardar instalador y compilacion
+        uses: actions/upload-artifact@v4
+        with:
+          name: GHOST-MOVILADOR-Windows
+          path: |
+            dist/**
+            installer/Output/**
+            src/GhostMovilador.App/bin/Release/**/publish/**
+          if-no-files-found: warn
