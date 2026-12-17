@@ -1,0 +1,15 @@
+<Window x:Class="GhostMovilador.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="GHOST MOVILADOR" Height="820" Width="1320" MinHeight="680" MinWidth="1050" WindowStartupLocation="CenterScreen" Background="{StaticResource BgBrush}" Foreground="White">
+ <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="245"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+  <Border Grid.Column="0" Background="#0D1220" BorderBrush="#202B43" BorderThickness="0,0,1,0"><DockPanel Margin="18">
+   <StackPanel DockPanel.Dock="Top"><StackPanel Orientation="Horizontal" Margin="0,10,0,30"><Border Width="42" Height="42" CornerRadius="13" Background="#1B3650" BorderBrush="{StaticResource AccentBrush}" BorderThickness="1"><TextBlock Text="G" FontSize="27" FontWeight="Black" Foreground="{StaticResource AccentBrush}" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border><StackPanel Margin="11,0"><TextBlock Text="GHOST" FontSize="20" FontWeight="Black"/><TextBlock Text="MOVILADOR" FontSize="10" Foreground="{StaticResource AccentBrush}"/></StackPanel></StackPanel>
+    <TextBlock Text="WORKSPACE" Foreground="{StaticResource MutedBrush}" FontSize="10" Margin="8,0,0,10"/>
+    <Button Content="◈   Dashboard" Tag="Dashboard" Click="Navigate_Click"/><Button Content="▣   iPhone Mirror" Tag="Mirror" Click="Navigate_Click"/><Button Content="⚡   Gaming Mode" Tag="Gaming" Click="Navigate_Click"/><Button Content="⌘   Game Mapper" Tag="Mapper" Click="Navigate_Click"/><Button Content="▤   Device Manager" Tag="Devices" Click="Navigate_Click"/><Button Content="⚙   Configuración" Tag="Settings" Click="Navigate_Click"/>
+   </StackPanel><StackPanel DockPanel.Dock="Bottom" Margin="4,20"><TextBlock Text="ESTADO DEL SISTEMA" Foreground="{StaticResource MutedBrush}" FontSize="10"/><TextBlock x:Name="ConnectionSummary" Text="Buscando dispositivos…" Margin="0,8,0,0" Foreground="{StaticResource AccentBrush}"/><TextBlock Text="GHOST MOVILADOR  •  0.3.0" Foreground="#65718B" FontSize="10" Margin="0,22,0,0"/></StackPanel>
+  </DockPanel></Border>
+  <Grid Grid.Column="1" Margin="30"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <DockPanel Grid.Row="0" Margin="0,0,0,24"><StackPanel><TextBlock x:Name="PageTitle" Text="Dashboard" FontSize="27" FontWeight="Bold"/><TextBlock x:Name="PageSubtitle" Text="Centro de control de tu experiencia móvil" Foreground="{StaticResource MutedBrush}" Margin="0,5,0,0"/></StackPanel><Border DockPanel.Dock="Right" Background="#14283A" CornerRadius="20" Padding="13,8" VerticalAlignment="Center"><TextBlock Text="●  SISTEMA LISTO" Foreground="{StaticResource AccentBrush}" FontSize="11" FontWeight="Bold"/></Border></DockPanel>
+   <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto"><Grid x:Name="ContentHost"/></ScrollViewer>
+   <TextBlock Grid.Row="2" Text="GHOST MOVILADOR  /  Conexión segura · Sin bypass de Apple · Sin controles ficticios" Foreground="#65718B" FontSize="10" Margin="0,18,0,0"/>
+  </Grid>
+ </Grid>
+</Window>

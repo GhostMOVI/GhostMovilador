@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GhostMovilador.App", "src\GhostMovilador.App\GhostMovilador.App.csproj", "{B2D17B73-38AA-4F57-8C21-62D7F8E57B90}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GhostMovilador.Tests", "tests\GhostMovilador.Tests\GhostMovilador.Tests.csproj", "{D58E4C0B-18A6-4D87-B6DD-3A45B8B5C02D}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {B2D17B73-38AA-4F57-8C21-62D7F8E57B90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {B2D17B73-38AA-4F57-8C21-62D7F8E57B90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {B2D17B73-38AA-4F57-8C21-62D7F8E57B90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {B2D17B73-38AA-4F57-8C21-62D7F8E57B90}.Release|Any CPU.Build.0 = Release|Any CPU
+  {D58E4C0B-18A6-4D87-B6DD-3A45B8B5C02D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {D58E4C0B-18A6-4D87-B6DD-3A45B8B5C02D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {D58E4C0B-18A6-4D87-B6DD-3A45B8B5C02D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {D58E4C0B-18A6-4D87-B6DD-3A45B8B5C02D}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal

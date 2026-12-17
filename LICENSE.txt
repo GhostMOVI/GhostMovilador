@@ -1,0 +1,9 @@
+GHOST MOVILADOR — Source code license
+
+Copyright (c) 2026 GHOST MOVILADOR.
+
+All rights reserved.
+
+No permission is granted to redistribute, sublicense, publish, or commercially exploit this source code or its derivatives without prior written permission from the copyright holder, except where a separate third-party license expressly applies.
+
+Third-party components remain subject to their respective licenses. See THIRD-PARTY-NOTICES.md.
